@@ -195,13 +195,13 @@
     /* ── FOTOS / RESULTADOS ── */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 20px;
       margin-top: 36px;
     }
 
-    @media (max-width: 520px) {
-      .gallery-grid { grid-template-columns: 1fr; }
+    @media (max-width: 720px) {
+      .gallery-grid { grid-template-columns: 1fr; max-width: 480px; margin-left: auto; margin-right: auto; }
     }
 
     .gallery-placeholder {
@@ -312,11 +312,32 @@
       border: 1px solid var(--border);
     }
 
+    .conexao-card {
+      background: var(--bg3);
+      margin: 0;
+    }
+
     .conexao-card img {
       width: 100%;
-      height: auto;
+      aspect-ratio: 3/4;
+      object-fit: cover;
       display: block;
     }
+
+    .conexao-card figcaption {
+      font-size: 13px;
+      font-weight: 600;
+      color: #ccc;
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    @media (max-width: 520px) {
+      .conexoes-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ── EVENTOS ── */
+    .eventos-section { background: var(--bg); }
 
     /* ── MÓDULOS ── */
     .modulos-grid {
@@ -554,8 +575,8 @@
       <div class="badge">Escola de Creators</div>
       <h1>Torne-se uma Creator de Sucesso em <em>7 dias</em> e ganhe de <em>R$ 2 a 6 mil por mês</em> trabalhando de casa.</h1>
       <p class="hero-sub">Mesmo que você esteja começando do zero e tenha apenas um celular em mãos.</p>
-      <a href="https://chat.whatsapp.com/Gn2uww3fh23FPGaWWFPwsw?s=cl&amp;p=i&amp;ilr=1" target="_blank" rel="noopener" class="cta-btn">
-        Quero entrar no Grupo VIP!
+      <a href="https://pay.cakto.com.br/32n3tyo_1470212" target="_blank" rel="noopener" class="cta-btn">
+        Comprar
       </a>
     </div>
 
@@ -627,21 +648,18 @@
       <p class="section-sub">Prints de faturamento, vídeos virais e conquistas reais que eu alcancei no TikTok Shop.</p>
       <div class="gallery-grid">
         <div class="gallery-placeholder">
-          <img src="images/Resultados%20Dezembro%202025.jpeg" alt="Resultados Dezembro 2025" />
+          <img src="images/resultados%20setembro%20de%202026.jpeg" alt="Resultados Setembro 2026" />
         </div>
         <div class="gallery-placeholder">
-          <img src="images/Resultados%20Janeiro%202026.jpeg" alt="Resultados Janeiro 2026" />
+          <img src="images/resultados%20outubro%202026.jpeg" alt="Resultados Outubro 2026" />
         </div>
         <div class="gallery-placeholder">
-          <img src="images/Resultados%20Marco%202026.jpeg" alt="Resultados Marco 2026" />
-        </div>
-        <div class="gallery-placeholder">
-          <img src="images/Resultados%20Abril%202026.jpeg" alt="Resultados Abril 2026" />
+          <img src="images/resultados%20novembro%202026.jpeg" alt="Resultados Novembro 2026" />
         </div>
       </div>
     </div>
     <div style="text-align:center; margin-top: 40px;">
-      <a href="https://chat.whatsapp.com/Gn2uww3fh23FPGaWWFPwsw?s=cl&amp;p=i&amp;ilr=1" target="_blank" rel="noopener" class="cta-btn">Quero entrar no Grupo VIP!</a>
+      <a href="https://pay.cakto.com.br/32n3tyo_1470212" target="_blank" rel="noopener" class="cta-btn">Comprar</a>
     </div>
   </section>
 
@@ -683,7 +701,7 @@
       </div>
     </div>
     <div style="text-align:center; margin-top: 48px;">
-      <a href="https://chat.whatsapp.com/Gn2uww3fh23FPGaWWFPwsw?s=cl&amp;p=i&amp;ilr=1" target="_blank" rel="noopener" class="cta-btn">Quero entrar no Grupo VIP!</a>
+      <a href="https://pay.cakto.com.br/32n3tyo_1470212" target="_blank" rel="noopener" class="cta-btn">Comprar</a>
     </div>
   </section>
 
@@ -697,22 +715,112 @@
       <h2 class="section-title">Pessoas que eu <em>nem imaginava</em> que conheceria</h2>
       <p class="section-sub">O TikTok Shop não gerou só renda. Abriu portas e criou conexões que eu nunca esperava.</p>
       <div class="conexoes-grid">
-        <div class="conexao-card">
-          <img src="images/image%20com%20Autoridade%20Celso%20Portioli.jpeg" alt="Com Celso Portioli" />
-        </div>
-        <div class="conexao-card">
-          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%281%29.jpeg" alt="Live com Simone Mendes" />
-        </div>
-        <div class="conexao-card">
-          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%282%29.jpeg" alt="Live com Simone Mendes" />
-        </div>
-        <div class="conexao-card">
-          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%283%29.jpeg" alt="Live com Simone Mendes" />
-        </div>
-        <div class="conexao-card">
-          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%284%29.jpeg" alt="Live com Simone Mendes" />
-        </div>
+        <figure class="conexao-card">
+          <img src="images/image%20com%20Autoridade%20Celso%20Portioli.jpeg" alt="Com Celso Portioli" loading="lazy" />
+          <figcaption>Com Celso Portioli</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%281%29.jpeg" alt="Live com Simone Mendes" loading="lazy" />
+          <figcaption>Live com Simone Mendes</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%282%29.jpeg" alt="Live com Simone Mendes" loading="lazy" />
+          <figcaption>Live com Simone Mendes</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%283%29.jpeg" alt="Live com Simone Mendes" loading="lazy" />
+          <figcaption>Live com Simone Mendes</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/Live%20com%20Autoridade%20Simone%20Mendes%20%284%29.jpeg" alt="Live com Simone Mendes" loading="lazy" />
+          <figcaption>Live com Simone Mendes</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/Foto%20com%20o%20Dr%20Pimenta.jpeg" alt="Com o Dr. Pimenta" loading="lazy" />
+          <figcaption>Com o Dr. Pimenta</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/foto%20com%20Octavio%20shop%20um%20dos%20maiores%20live%20sellers.jpeg" alt="Com Octavio Shop, um dos maiores live sellers" loading="lazy" />
+          <figcaption>Com Octavio Shop, um dos maiores live sellers</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/foto%20com%20influenciadores%20%281%29.jpeg" alt="Com influenciadores" loading="lazy" />
+          <figcaption>Com influenciadores</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/foto%20com%20influenciadores%20%282%29.jpeg" alt="Com influenciadores" loading="lazy" />
+          <figcaption>Com influenciadores</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/foto%20com%20influenciadores%20%283%29.jpeg" alt="Com influenciadores" loading="lazy" />
+          <figcaption>Com influenciadores</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/foto%20com%20influenciadores%20%284%29.jpeg" alt="Com influenciadores" loading="lazy" />
+          <figcaption>Com influenciadores</figcaption>
+        </figure>
       </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       EVENTOS
+  ═══════════════════════════════════════ -->
+  <section class="section eventos-section">
+    <div class="container text-center">
+      <div class="badge">Bastidores</div>
+      <h2 class="section-title">Eventos que eu <em>participei</em></h2>
+      <p class="section-sub">Convites de grandes marcas e do próprio TikTok, tudo conquistado vendendo pelo celular.</p>
+      <div class="conexoes-grid">
+        <figure class="conexao-card">
+          <img src="images/evento%20tiktok%20awards.jpeg" alt="TikTok Awards" loading="lazy" />
+          <figcaption>TikTok Awards</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/foto%20no%20evento%20tiktok%20awards.jpeg" alt="TikTok Awards" loading="lazy" />
+          <figcaption>TikTok Awards</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/sede%20do%20tiktok.jpeg" alt="Na sede do TikTok" loading="lazy" />
+          <figcaption>Sede do TikTok</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/evento%20tiktok.jpeg" alt="Evento TikTok" loading="lazy" />
+          <figcaption>Evento TikTok</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/mais%20um%20evento%20do%20tiktok.jpeg" alt="Evento TikTok" loading="lazy" />
+          <figcaption>Evento TikTok</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/Foto%20no%20tiktok.jpeg" alt="No TikTok" loading="lazy" />
+          <figcaption>No TikTok</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/evento%20da%20crocs.jpeg" alt="Evento Crocs" loading="lazy" />
+          <figcaption>Evento Crocs</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/evento%20de%20inauguracao%20da%20eletrolux.jpeg" alt="Inauguração Electrolux" loading="lazy" />
+          <figcaption>Inauguração Electrolux</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/evento%20renner.jpeg" alt="Evento Renner" loading="lazy" />
+          <figcaption>Evento Renner</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/inauguracao%20da%20renner.jpeg" alt="Inauguração Renner" loading="lazy" />
+          <figcaption>Inauguração Renner</figcaption>
+        </figure>
+        <figure class="conexao-card">
+          <img src="images/evento%20tramontina.jpeg" alt="Evento Tramontina" loading="lazy" />
+          <figcaption>Evento Tramontina</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top: 48px;">
+      <a href="https://pay.cakto.com.br/32n3tyo_1470212" target="_blank" rel="noopener" class="cta-btn">Comprar</a>
     </div>
   </section>
 
@@ -761,7 +869,7 @@
       </div>
     </div>
     <div style="text-align:center; margin-top: 48px;">
-      <a href="https://chat.whatsapp.com/Gn2uww3fh23FPGaWWFPwsw?s=cl&amp;p=i&amp;ilr=1" target="_blank" rel="noopener" class="cta-btn">Quero entrar no Grupo VIP!</a>
+      <a href="https://pay.cakto.com.br/32n3tyo_1470212" target="_blank" rel="noopener" class="cta-btn">Comprar</a>
     </div>
   </section>
 
@@ -779,7 +887,7 @@
       <div class="oferta-box">
         <span class="lancamento-tag">⚡ Preço de lançamento</span>
         <p class="preco-de">De R$ 497,00</p>
-        <p class="preco-por">SURPRESA</p>
+        <p class="preco-por"><em>R$</em> 197,00</p>
         <!--<p class="parcelamento">ou 12x de R$ 19,90 no cartão</p>-->
 
         <div class="bonus-list">
@@ -792,8 +900,8 @@
           <div class="bonus-item">Bônus: Do CLT ao TikTok Shop</div>
         </div>
 
-        <a href="https://chat.whatsapp.com/Gn2uww3fh23FPGaWWFPwsw?s=cl&amp;p=i&amp;ilr=1" target="_blank" rel="noopener" class="cta-btn">
-          Quero entrar no Grupo VIP!
+        <a href="https://pay.cakto.com.br/32n3tyo_1470212" target="_blank" rel="noopener" class="cta-btn">
+          Comprar
           <small>Clique aqui e garanta sua vaga</small>
         </a>
       </div>
@@ -850,8 +958,8 @@
     <div class="container-sm">
       <h2>A única decisão que falta é a <em>sua.</em></h2>
       <p>As vagas de lançamento são limitadas e o preço vai subir. Garante a sua agora.</p>
-      <a href="https://chat.whatsapp.com/Gn2uww3fh23FPGaWWFPwsw?s=cl&amp;p=i&amp;ilr=1" target="_blank" rel="noopener" class="cta-btn">
-        Quero entrar no Grupo VIP!
+      <a href="https://pay.cakto.com.br/32n3tyo_1470212" target="_blank" rel="noopener" class="cta-btn">
+        Comprar
         <small>Garantia de 7 dias · Acesso imediato</small>
       </a>
     </div>
